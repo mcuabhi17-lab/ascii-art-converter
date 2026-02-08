@@ -1,34 +1,39 @@
 # ASCII Art Converter
 
-Convert any image into ASCII art directly in your terminal.
+Convert any image into ASCII art directly in your terminal using Jimp.
 
-## Requirements
+## Features
 
-- Node.js (v14 or higher)
-- npm
+- **Jimp-based**: Lightweight and pure JS (no native compilation needed).
+- **Supports Formats**: JPEG, PNG, BMP, TIFF, GIF.
+- **Adjustable Size**: Set custom width (height auto-adjusted).
 
 ## Usage
 
-1.  **Install dependencies:**
+1.  **Install Dependencies:**
     ```bash
     npm install
     ```
 
-2.  **Run the script:**
+2.  **Run:**
     ```bash
-    node index.js path/to/your/image.jpg
+    # Basic usage
+    node index.js path/to/image.jpg
+
+    # Custom width (default 100)
+    node index.js path/to/image.jpg 150
     ```
 
 ## Example
 
 ```bash
-node index.js cat.png
+node index.js cat.png 80
 ```
 
-## Features
+## Requirements
 
-- Uses `ascii-art` library for high-quality conversion.
-- Supports JPEG, PNG, etc.
+- Node.js
+- npm
 
 ## License
 
